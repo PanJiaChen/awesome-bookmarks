@@ -187,6 +187,7 @@ sidebar: auto
 - [**time.graphics**](https://time.graphics/editor) 在线 milestone timeline 生成器
 - [**processon**](https://www.processon.com/) 免费在线作图，支持流程图、思维导图、原型图、UML、网络拓扑图、组织结构图等
 - [**龙轩导航**](http://ilxdh.com/) 一个总结了不少实用网站的导航
+- [**BotsTest**](https://botstest.com/) 机器人与具身智能资源导航，可查阅带来源链接的机器人规格，并按任务查找模型、数据集与评测基准
 
 ## 生活
 
