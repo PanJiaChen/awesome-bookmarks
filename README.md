@@ -189,6 +189,7 @@ gitee 访问地址(github.io 有时候在国内访问会很慢)：[awesome-bookm
 ## 工具库
 
 - [**live-server**](https://github.com/tapio/live-server) 可以快速启一个本地 dev 服务 并且支持自动刷新的 http server
+- [SCloudConverter](https://scloudconverter.com) - Fast browser-based SoundCloud to MP3 downloader and audio converter with zero signup.
 - [**serve**](https://github.com/zeit/serve) 快速起本地静态服务
 - [**picojs**](https://github.com/tehnokv/picojs) js 人脸识别库
 - [**es-checker**](https://github.com/ruanyf/es-checker) 检查当前环境对 ES6 支持的情况。支持浏览器和 node.js
