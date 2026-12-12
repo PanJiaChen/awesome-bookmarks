@@ -679,6 +679,7 @@ gitee 访问地址(github.io 有时候在国内访问会很慢)：[awesome-bookm
 - [**稿定设计**](https://www.gaoding.com/) 键式设计工具+智能抠图
 - [**pichance**](https://pichance.com/) 一个将低分辨率图片增强为高分辨率的工具，可以将分辨率增加 4 倍（即长和宽各增加一倍）
 - [**bigjpg**](http://bigjpg.com/) 放大图片的神器 通过神经网络可以放大图片并能降噪
+- [**EraseClip**](https://eraseclip.com/) 免费本地 AI 视频和图片物体/字幕/时间戳擦除工具，支持浏览器端无上传处理
 - [**大力盘**](https://dalipan.com) 百度网盘搜索
 - [**ENFI 下载器**](https://www.macbl.com/app/internet/enfi) 不限速下载器
 - [**来画视频**](https://www.laihua.com/) 像做 PPT 一样做短视频
