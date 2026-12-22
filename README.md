@@ -153,6 +153,7 @@ gitee 访问地址(github.io 有时候在国内访问会很慢)：[awesome-bookm
 - [**zdog**](https://github.com/metafizzy/zdog) 3D engine 引擎
 - [**leonsans**](https://github.com/cmiscm/leonsans) 酷炫的 字体 动画 geometric sans-serif typeface made with code
 - [**css-doodle**](https://github.com/css-doodle/css-doodle) A web component for drawing patterns with CSS 一个用于使用 CSS 绘制图案的 Web 组件
+- [**WebGPU Storm Clouds**](https://github.com/anriku-ventures/webgpu-storm-clouds) 实时渲染体积云和闪电，可以在示例里查看各个渲染阶段的 WGSL 源码
 
 ## Vue
 
